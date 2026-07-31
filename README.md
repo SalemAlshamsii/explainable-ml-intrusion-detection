@@ -10,7 +10,7 @@
 
 ------------------------------------------------------------------------
 
-## 📖 Overview
+##  Overview
 
 Cyberattacks continue to increase in frequency and sophistication,
 making Intrusion Detection Systems (IDS) a critical component of modern
@@ -24,7 +24,7 @@ supervised machine learning models, and SHAP (SHapley Additive
 exPlanations) to deliver both high predictive performance and
 interpretable decision-making.
 
-## 🎯 Objectives
+##  Objectives
 
 -   Build an accurate ML-based IDS.
 -   Compare multiple supervised learning algorithms.
@@ -33,7 +33,7 @@ interpretable decision-making.
 -   Improve interpretability using SHAP.
 -   Support transparent cybersecurity decision-making.
 
-## ⭐ Key Features
+##   Key Features
 
 -   End-to-end ML pipeline
 -   Missing value and infinite value handling
@@ -45,7 +45,7 @@ interpretable decision-making.
 -   SHAP explainability
 -   Comparative evaluation
 
-## 📊 Dataset
+##   Dataset
 
 **Dataset:** CIC-IDS2017
 
@@ -60,7 +60,7 @@ Representative attack categories include:
 -   Infiltration
 -   Benign traffic
 
-## ⚙️ Data Preprocessing Pipeline
+##   Data Preprocessing Pipeline
 
 1.  Missing value handling
 2.  Infinite value replacement
@@ -69,7 +69,7 @@ Representative attack categories include:
 5.  ANOVA feature selection
 6.  PCA dimensionality reduction
 
-## 🧠 System Architecture
+##   System Architecture
 
 ``` text
 Raw Network Traffic
@@ -102,7 +102,7 @@ Performance Evaluation
 SHAP Explainability
 ```
 
-## 🤖 Models Evaluated
+##   Models Evaluated
 
   Model
   ---------------------------
@@ -112,7 +112,7 @@ SHAP Explainability
   K-Nearest Neighbors
   Artificial Neural Network
 
-## 📈 Performance Highlights
+##   Performance Highlights
 
   Metric           Best Result
   ------------ ---------------
@@ -122,7 +122,7 @@ SHAP Explainability
   Recall                99.81%
   F1 Score              99.74%
 
-## 🔍 Explainable AI
+##   Explainable AI
 
 SHAP was integrated to provide:
 
@@ -131,7 +131,7 @@ SHAP was integrated to provide:
 -   Improved analyst trust
 -   Transparent model reasoning
 
-## 🎓 Research Contributions
+##   Research Contributions
 
 -   End-to-end explainable IDS pipeline
 -   Comprehensive preprocessing workflow
@@ -140,7 +140,7 @@ SHAP was integrated to provide:
 -   Demonstration that explainability can complement high predictive
     performance
 
-## 🌍 Practical Applications
+##   Practical Applications
 
 Potential applications include:
 
@@ -151,20 +151,20 @@ Potential applications include:
 -   Smart cities
 -   Security Operations Centers (SOC)
 
-## 🇦🇪 UAE Relevance
+##   UAE Relevance
 
 The project discusses the potential value of explainable IDS for UAE
 digital infrastructure and responsible AI adoption, including smart city
 initiatives and critical infrastructure.
 
-## ⚖️ Limitations
+##   Limitations
 
 -   Single benchmark dataset
 -   Offline evaluation
 -   No real-time deployment
 -   Future datasets and architectures remain to be explored
 
-## 🚀 Future Work
+##   Future Work
 
 -   CNN/LSTM-based IDS
 -   Additional benchmark datasets
@@ -173,7 +173,7 @@ initiatives and critical infrastructure.
 -   SIEM integration
 -   Enhanced explainability techniques
 
-## 📁 Repository Structure
+##   Repository Structure
 
 ``` text
 explainable-ml-intrusion-detection/
@@ -188,7 +188,7 @@ explainable-ml-intrusion-detection/
 └── .gitignore
 ```
 
-## 💻 Installation
+##   Installation
 
 ``` bash
 git clone https://github.com/<SalemAlshamsii>/explainable-ml-intrusion-detection.git
@@ -203,12 +203,12 @@ Open:
 notebook/ml_ids_analysis.ipynb
 ```
 
-## ▶️ Usage
+##   Usage
 
 Run the notebook sequentially to reproduce the preprocessing, model
 training, evaluation, and SHAP analysis described in the report.
 
-## 📄 Project Report
+##   Project Report
 
 The accompanying report is located in:
 
@@ -216,12 +216,12 @@ The accompanying report is located in:
 paper/explainable_ml_ids_report.pdf
 ```
 
-## 🔁 Reproducibility
+##   Reproducibility
 
 Install the dependencies, obtain the CIC-IDS2017 dataset, update local
 dataset paths if necessary, and execute the notebook from top to bottom.
 
-## 👥 Authors
+##   Authors
 
 This project was completed as a collaborative course project. Please
 refer to the accompanying report for the complete list of authors.
@@ -229,7 +229,7 @@ refer to the accompanying report for the complete list of authors.
 This GitHub repository is maintained as part of a professional AI
 portfolio.
 
-## 🙏 Acknowledgements
+##   Acknowledgements
 
 -   Zayed University
 -   ICS 351 -- Machine Learning
@@ -237,15 +237,15 @@ portfolio.
 -   Scikit-learn
 -   SHAP
 
-## 📚 Citation
+##   Citation
 
 Please cite the accompanying project report if referencing this work.
 
-## 📜 License
+##   License
 
 Released under the MIT License.
 
-## 📬 Contact
+##   Contact
 
 www.linkedin.com/in/salem-alshamsi-574ba82ba
 
