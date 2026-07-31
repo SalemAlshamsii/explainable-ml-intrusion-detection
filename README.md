@@ -173,19 +173,20 @@ initiatives and critical infrastructure.
 -   SIEM integration
 -   Enhanced explainability techniques
 
-##   Repository Structure
+## Repository Structure
 
-``` text
+```text
 explainable-ml-intrusion-detection/
 ├── notebook/
+│   └── ml_ids_analysis.ipynb
+│
 ├── paper/
-├── figures/
-├── data/
-├── models/
-├── README.md
-├── requirements.txt
+│   └── explainable_ml_ids_report.pdf
+│
+├── .gitignore
 ├── LICENSE
-└── .gitignore
+├── README.md
+└── requirements.txt
 ```
 
 ##   Installation
